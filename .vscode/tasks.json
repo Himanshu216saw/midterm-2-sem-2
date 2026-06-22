@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install and build student profile",
+			"type": "shell",
+			"command": "cmd /d /s /c \"cd /d C:\\Users\\HP\\OneDrive\\Desktop\\pracital assisment 2 && npm.cmd install && npm.cmd run build\"",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check runtimes",
+			"type": "shell",
+			"command": "cmd /d /s /c \"cd /d C:\\Users\\HP\\OneDrive\\Desktop\\pracital assisment 2 && node -v && python -V && npm -v\"",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
